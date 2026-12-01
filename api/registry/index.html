@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>stable_pretraining.registry &#8212; stable-pretraining 0.1.dev1+gab836bf69 documentation</title>
+    <title>stable_pretraining.registry &#8212; stable-pretraining 0.1.dev1+ge10d4279c documentation</title>
   
   
   
@@ -43,7 +43,7 @@
   <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
 <link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
-    <script src="../../_static/documentation_options.js?v=6f67d992"></script>
+    <script src="../../_static/documentation_options.js?v=efe9d119"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
@@ -181,7 +181,7 @@
   
   
   
-    <p class="title logo__title">stable-pretraining 0.1.dev1+gab836bf69 documentation</p>
+    <p class="title logo__title">stable-pretraining 0.1.dev1+ge10d4279c documentation</p>
   
 </a></div>
         <div class="sidebar-primary-item">
@@ -530,7 +530,7 @@ network — just files under <code class="docutils literal notranslate"><span cl
 <p>In addition to the standard <code class="docutils literal notranslate"><span class="pre">log_metrics</span></code> / <code class="docutils literal notranslate"><span class="pre">log_hyperparams</span></code> Lightning
 hooks, <code class="docutils literal notranslate"><span class="pre">RegistryLogger</span></code> exposes <code class="docutils literal notranslate"><span class="pre">log_image(key,</span> <span class="pre">images,</span> <span class="pre">step=…,</span> <span class="pre">caption=…)</span></code>
 and <code class="docutils literal notranslate"><span class="pre">log_video(key,</span> <span class="pre">videos,</span> <span class="pre">step=…,</span> <span class="pre">caption=…,</span> <span class="pre">fps=…)</span></code>. These match
-<code class="xref py py-class docutils literal notranslate"><span class="pre">WandbLogger</span></code>’s signatures, so existing
+<a class="reference external" href="https://lightning.ai/docs/pytorch/stable/reference/generated/lightning.pytorch.loggers.WandbLogger#lightning.pytorch.loggers.WandbLogger" title="(in PyTorch Lightning v2.6.6)"><code class="xref py py-class docutils literal notranslate"><span class="pre">WandbLogger</span></code></a>’s signatures, so existing
 callbacks that call <code class="docutils literal notranslate"><span class="pre">trainer.logger.log_image(...)</span></code> start writing to disk
 without any code change. Files land under <code class="docutils literal notranslate"><span class="pre">{run_dir}/media/&lt;safe_tag&gt;/</span></code>
 and each event is appended to <code class="docutils literal notranslate"><span class="pre">{run_dir}/media.jsonl</span></code> for indexing.</p>

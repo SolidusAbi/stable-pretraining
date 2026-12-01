@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>&lt;no title&gt; &#8212; stable-pretraining 0.1.dev1+gab836bf69 documentation</title>
+    <title>&lt;no title&gt; &#8212; stable-pretraining 0.1.dev1+ge10d4279c documentation</title>
   
   
   
@@ -43,7 +43,7 @@
   <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
 <link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
-    <script src="../../_static/documentation_options.js?v=6f67d992"></script>
+    <script src="../../_static/documentation_options.js?v=efe9d119"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
@@ -179,7 +179,7 @@
   
   
   
-    <p class="title logo__title">stable-pretraining 0.1.dev1+gab836bf69 documentation</p>
+    <p class="title logo__title">stable-pretraining 0.1.dev1+ge10d4279c documentation</p>
   
 </a></div>
         <div class="sidebar-primary-item">
@@ -778,7 +778,7 @@ reach 82% (it needs JFT-scale pretraining). Use ViT-L for the accuracy target.</
 </span>        <span class="n">max_steps</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">max_steps</span> <span class="k">if</span> <span class="n">args</span><span class="o">.</span><span class="n">max_steps</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="w">
 </span>        <span class="n">overfit_batches</span><span class="o">=</span><span class="n">args</span><span class="o">.</span><span class="n">overfit_batches</span> <span class="k">if</span> <span class="n">args</span><span class="o">.</span><span class="n">overfit_batches</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">0.0</span><span class="p">,</span><span class="w">
 </span>        <span class="n">callbacks</span><span class="o">=</span><span class="p">[</span><span class="w">
-</span>            <span class="n">pl</span><span class="o">.</span><span class="n">pytorch</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">LearningRateMonitor</span><span class="p">(</span><span class="n">logging_interval</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">step</span><span class="s2">&quot;</span><span class="p">)</span><span class="p">,</span><span class="w">
+</span>            <a class="sphx-glr-backref-module-lightning-pytorch-callbacks sphx-glr-backref-type-py-class sphx-glr-backref-instance reference external" href="https://lightning.ai/docs/pytorch/stable/optional-api/api/lightning.pytorch.callbacks.LearningRateMonitor#lightning.pytorch.callbacks.LearningRateMonitor" title="lightning.pytorch.callbacks.LearningRateMonitor"><span class="n">pl</span><span class="o">.</span><span class="n">pytorch</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">LearningRateMonitor</span></a><span class="p">(</span><span class="n">logging_interval</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">step</span><span class="s2">&quot;</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>            <span class="n">TopkAccuracy</span><span class="p">(</span><span class="p">)</span><span class="p">,</span><span class="w">
 </span>        <span class="p">]</span><span class="p">,</span><span class="w">
 </span>        <span class="n">num_sanity_val_steps</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="w">
